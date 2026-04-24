@@ -1,0 +1,104 @@
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #87CEFA, #ffb6c1);
+            text-align: center;
+            color: #333;
+        }
+        nav a{
+    color:rgb(186, 33, 132);
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    padding:8px 15px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:white;
+    color:#d138a6;
+}
+
+        h1 {
+            margin-top: 30px;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .hobby-text {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            border-radius: 20px;
+            width: 70%;
+            text-align: center;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            width: 100%;
+        }
+
+        .image-card {
+            position: relative;
+            width: 250px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            transition: 0.5s;
+        }
+
+        .image-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 182, 193, 0.95);
+            color: white;
+            padding: 15px;
+            font-size: 14px;
+            transform: translateY(100%);
+            transition: 0.5s;
+        }
+
+        .image-card:hover .caption {
+            transform: translateY(0);
+        }
+
+
+        footer {
+            margin-top: 40px;
+            padding: 15px;
+            color: white;
+        }

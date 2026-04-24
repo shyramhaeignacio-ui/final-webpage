@@ -1,0 +1,130 @@
+body{
+    margin:0;
+    font-family:'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#87CEEB,#ffb6f9);
+}
+
+/* NAV */
+nav{
+    text-align:center;
+    padding:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+}
+
+nav a{
+    color:rgb(186, 33, 132);
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    padding:8px 15px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:white;
+    color:#d138a6;
+}
+
+
+/* TITLE */
+h1{
+    text-align:center;
+    color:white;
+    margin-top:20px;
+    text-shadow:0 2px 5px rgba(0,0,0,0.3);
+}
+
+/* TIMELINE */
+.timeline{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:40px;
+    padding:40px;
+    position:relative;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    width:4px;
+    height:100%;
+    background:white;
+    opacity:0.5;
+}
+
+/* FLIP CARD */
+.flip-card{
+    width:320px;
+    height:380px;
+    perspective:1000px;
+    position:relative;
+}
+
+.flip-inner{
+    width:100%;
+    height:100%;
+    position:relative;
+    transition:transform 0.8s;
+    transform-style:preserve-3d;
+}
+
+.flip-card:hover .flip-inner{
+    transform:rotateY(180deg);
+}
+
+/* FRONT & BACK */
+.flip-front, .flip-back{
+    position:absolute;
+    width:100%;
+    height:100%;
+    border-radius:25px;
+    backface-visibility:hidden;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* FRONT IMAGE */
+.flip-front img{
+    width:100%;
+    height:75%;
+    object-fit:cover;
+}
+
+.flip-front{
+    background:white;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    color:#ff1493;
+}
+
+.flip-front h3{
+    margin:10px 0;
+}
+
+/* BACK */
+.flip-back{
+    background:white;
+    color:#ff1493;
+    transform:rotateY(180deg);
+    padding:20px;
+    text-align:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+/* GLOW EFFECT */
+.flip-card:hover{
+    box-shadow:0 0 25px #ff69b4, 0 0 25px #00bfff;
+    border-radius:25px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #fbcfe8;
+}

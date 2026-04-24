@@ -1,0 +1,107 @@
+body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #87CEFA, #ffb6c1);
+            text-align: center;
+            color: #333;
+        }
+        nav{
+    text-align:center;
+    padding:20px;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+}
+
+nav a{
+    color:rgb(186, 33, 132);
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    padding:8px 15px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+     background:white;
+    color:#d138a6;
+
+
+}
+   
+        h1 {
+            margin-top: 30px;
+            color: white;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        .container {
+            padding: 30px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .intro {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 20px;
+            width: 70%;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .friends {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .friend-card {
+            position: relative;
+            width: 280px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-12px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .friend-card img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .friend-card:hover img {
+            transform: scale(1.1);
+        }
+
+        .caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255, 182, 193, 0.95);
+            color: white;
+            padding: 15px;
+            transform: translateY(100%);
+            transition: 0.5s;
+            font-size: 14px;
+        }
+
+        .friend-card:hover .caption {
+            transform: translateY(0);
+        }
+        footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #bfdbfe;
+}
